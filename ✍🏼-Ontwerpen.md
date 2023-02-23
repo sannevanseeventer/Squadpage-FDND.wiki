@@ -1,6 +1,7 @@
 <h3> Ontwerpfase 1 </h3>
 In de eerste ontwerpfase hebben wij met het team verschillende filtersystemen en ideeën voor de squadpage bedacht. Elk teamlid koos uiteindelijk een onderwerp uit en ging hier mee aan de slag met schetsen. Mijn eerste keuze was een filtersysteem op tijd van binnenkomst van de studenten. 
 <br>
+<br>
 De onderstaande schetsen zijn hieruit gekomen: 
 
 <br>
@@ -12,6 +13,7 @@ De onderstaande schetsen zijn hieruit gekomen:
 
 <h3> Ontwerpfase 2 </h3>
 Ik kwam erachter dat ik vast zat met mijn creativiteit met dit concept en dat ik niet tevreden was. Ik heb daarom gekozen om het filtersysteem makkelijk te houden en te filteren op squad.
+<br>
 <br>
 De onderstaande schetsen zijn hieruit gekomen: 
 
