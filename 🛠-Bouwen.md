@@ -2,6 +2,12 @@
 <h3> Bouwfase 1 </h3>
 Bij het bouwen in deze fase heb ik het voorbeeld gebruikt van de code die werd uitgelegd in de les en heb ik comments neergezet bij de gebruikte Node code om dit beter te begrijpen. Ik heb npm install uitgevoerd en gezorgd dat de mappenstructuur overeen kwam met het voorbeeld. Het is gelukt om het voorbeeld van de squadpage op een localhost te krijgen. Vanuit hier ben ik verder gaan bouwen en heb ik mijn design geprobeerd door te voeren. 
 
+<br>
+
+<h4> Codevoorbeeld cards met gebruik van Whois: </4>
+
+<br>
+
 ```html
    <!-- Onderstaande regel geeft aan dat voor elke member van de squad de  class .card van toepassing is  -->
         <% squad.members.forEach(member=> { %>
@@ -21,6 +27,26 @@ Bij het bouwen in deze fase heb ik het voorbeeld gebruikt van de code die werd u
                         <%= member.surname %>
                     </h2>
 ```
+
+<br>
+
+<h4> Tekstanimatie met gebruik van Whois: </h4>
+
+<br>
+
+```html
+<ul>
+        <li><a class="A" href="/?squad=squad-a-2022">Squad A</a></li>
+        <li><a class="B" href="/?squad=squad-b-2022">Squad B</a></li>
+        <li><a class="C" href="/?squad=squat-c-2022">Squad C</a></li>
+        <li><a class="A" href="/?squad=squad-a-2022">Squad A</a></li>
+        <li><a class="B" href="/?squad=squad-b-2022">Squad B</a></li>
+        <li><a class="C" href="/?squad=squat-c-2022">Squad C</a></li>
+      </ul>
+    </div>
+```
+
+<br>
 
 <h3> Bouwfase 2 </h3>
 Bij het bouwen in deze fase heb ik de bestanden van mijn oude visitekaartje gekopieerd naar verschillende mapjes.Ik heb nieuwe mappen aangemaakt en hier structuur in toegepast. Ik heb de style.css opnieuw gelinkt, omdat deze nu in een andere map zat in vergelijking met de vorige versie. Vervolgens heb ik mijn HTML code in 3 delen opgesplitst. Het overzetten van mijn oude visitekaartje was nog best een uitdaging, omdat deze eerst niet werkte door het JS deel. Dit is uiteindelijk opgelost.
