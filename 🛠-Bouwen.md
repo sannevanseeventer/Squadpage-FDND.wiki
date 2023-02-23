@@ -4,8 +4,7 @@ Bij het bouwen in deze fase heb ik het voorbeeld gebruikt van de code die werd u
 
 <br>
 
-<h4> Codevoorbeeld cards met gebruik van Whois: </h4>
-
+<h4> Code cards</h4>
 <br>
 
 ```html
@@ -30,8 +29,7 @@ Bij het bouwen in deze fase heb ik het voorbeeld gebruikt van de code die werd u
 
 <br>
 
-<h4> Tekstanimatie met gebruik van Whois: </h4>
-
+<h4> Code tekstanimatie </h4>
 <br>
 
 ```html
@@ -49,62 +47,47 @@ Bij het bouwen in deze fase heb ik het voorbeeld gebruikt van de code die werd u
 <br>
 
 <h3> Bouwfase 2 </h3>
-Bij het bouwen in deze fase heb ik de bestanden van mijn oude visitekaartje gekopieerd naar verschillende mapjes.Ik heb nieuwe mappen aangemaakt en hier structuur in toegepast. Ik heb de style.css opnieuw gelinkt, omdat deze nu in een andere map zat in vergelijking met de vorige versie. Vervolgens heb ik mijn HTML code in 3 delen opgesplitst. Het overzetten van mijn oude visitekaartje was nog best een uitdaging, omdat deze eerst niet werkte door het JS deel. Dit is uiteindelijk opgelost.
+Bij bouwfase twee is uiteindelijk mijn gemaakte design uitgekozen en hebben we met het team issues ingeschoten van de verbeterpunten. Uiteindelijk hebben we de kaarten van een medestudent uit het team toegevoegd aan mijn gemaakte design en dit is zeker een toffe toevoeging geweest. We hebben de issues verdeeld en iedereen heeft een taak op zich genomen. Uiteindelijk is het gelukt om de geselecteerde squad actief te krijgen met onderstaande code. 
 
-<h4>HTML</h4>
-Ik heb de html geprobeerd netter te maken. Hieronder zie je een voorbeeld van hoe ik de data uit de database gebruik in html. 
-<br>
-<br>
+<h4>Code active links</h4>
 
 ```html
-
-     <h2 class="name__person">
-              <%= member.name %>
-                <%= member.prefix %>
-                  <%= member.surname %>
-            </h2>
-
+                 <!-- bij filter animatie: als de slug 'squad-a-2022' wordt gebruikt krijgt 'Squad A' een active class toegewezen en blijft deze wit-->
+                    <a class="A<% if (squad.slug === 'squad-a-2022') { %> active<% };%>"
+                      href="/?squad=squad-a-2022#cards">Squad A</a>
+                  </li>
+                  <li>
+                    <a class="B<% if (squad.slug === 'squad-b-2022') { %> active<% };%>"
+                      href="/?squad=squad-b-2022#cards">Squad B</a>
+                  </li>
+                  <li>
+                    <a class="C<% if (squad.slug === 'squat-c-2022') { %> active<% };%>"
+                      href="/?squad=squat-c-2022#cards">Squad C</a>
+                  </li>
 ```
 
-<h4> CSS </h4>
-Ook met de CSS heb ik mijn best gedaan om netjes en DRY te werken. Dit vind ik soms nog wel lastig. Hieronder zie je hoe ik het visitekaartje laat draaien. 
-<br>
 <br>
 
-```css
-
-.flip-card-container.flip .flip-card {
-    transform: rotateY(180deg);
-}
-
-```
-
-<h4> JS</h4>
-Ik heb geprobeerd om met Javascript het kaartje te laten draaien. Het lukte in het begin niet om het kaartje terug te laten draaien, maar dit heb ik met behulp van een student kunnen oplossen. Hieronder een voorbeeld hoe ik de verschillende kaartjes aanspreek en laat flippen:
-<br>
-<br>
+<h4> Comments Node.js </h4>
 
 ```js
 
-no.addEventListener("click", function() {
-    flipCardContainer.classList.add ("option-3");
-    flipCardContainer.classList.add ("flip");
-    console.log('NOPE')
-});
+// Stel in hoe we express gebruiken
+app.set('view engine', 'ejs') // verwijst naar de htmlcode
+app.set('views', './views') // verwijst naar de footer, header en de index
+app.use(express.static('public')) // verwijst naar alle zichtbare onderdelen in de public map
 
-info.addEventListener("click", function() {
-    flipCardContainer.classList.add ("option-2");
-    flipCardContainer.classList.add ("flip");
+// Maakt een route voor de index, get = informate die je terugkrijgt vanuit de database
+app.get('/', (request, response) => { // Dit zorg ervoor dat je de informatie ontvangt. Je vraagt en krijgteen antwoord terug
+  console.log(request.query.squad) // test met de onderstaande slug squad-a-2022
 
-    console.log('INFO')
-});
+  let slug = request.query.squad || 'squad-a-2022' // Deze squad is standaard zichtbaar bij een request
+  let orderBy = request.query.orderBy || 'name' // Voor als je wilt sorteren op naam ipv op squad
+  let squadUrl = url + slug + '?orderBy=' + orderBy + '&direction=ASC' // bovenstaande url regel 4 + slug + orderby + volgorde voor naar achter
 
-yes.addEventListener("click", function() {
-    flipCardContainer.classList.add ("option-1");
-    flipCardContainer.classList.add ("flip");
+  fetchJson(squadUrl).then((data) => { // bij gebruik url -> zie je data -> vervolgens response met de index +  data
+    response.render('index', data)
+  })
 
-    console.log('YES')
-});
-
+})
 ```
-
