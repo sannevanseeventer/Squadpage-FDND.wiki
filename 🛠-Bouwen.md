@@ -4,7 +4,7 @@ Bij het bouwen in deze fase heb ik het voorbeeld gebruikt van de code die werd u
 
 <br>
 
-<h4> Codevoorbeeld cards met gebruik van Whois: </4>
+<h4> Codevoorbeeld cards met gebruik van Whois: </h4>
 
 <br>
 
