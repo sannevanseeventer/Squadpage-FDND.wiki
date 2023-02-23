@@ -1,0 +1,3 @@
+We hebben gewerkt in verschillende branches en het samenwerken verliep soepel. We hadden duidelijke afspraken gemaakt en de communicatie met het team was erg fijn en duidelijk. We hebben een paar merge-conflicten gehad, maar deze hebben we gelukkig kunnen oplossen. Wij hebben het project online gezet met Cyclic.sh en hebben een werkende automatisch gegenereerde url gekregen. Het online zetten verliep soepen en de squadpage staat online. 
+
+🌐 Klik [hier](https://long-slug-loafers.cyclic.app/) om de squadpage te bekijken.
