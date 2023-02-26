@@ -8,4 +8,5 @@
 <li><a href="#Bouwen"> 🛠 Bouwen</a></li>  
 <li><a href="#Integreren"> 📲 Integreren</a></li> 
 <li><a href="#Testen"> 🖲 Testen</a></li> 
+<li><a href="#Feedbacksessies"> ✅ Feedbacksessies</a></li> 
 </ul>
