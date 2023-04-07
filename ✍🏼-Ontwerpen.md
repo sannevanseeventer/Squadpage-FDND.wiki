@@ -12,11 +12,9 @@ De onderstaande schetsen zijn hieruit gekomen:
 <br>
 
 <h3> Ontwerpfase 2 </h3>
-Ik kwam erachter dat ik vast zat met mijn creativiteit met dit concept en dat ik niet tevreden was. Ik heb daarom gekozen om het filtersysteem makkelijk te houden en te filteren op squad.
-<br>
-<br>
-De onderstaande schetsen zijn hieruit gekomen: 
+Ik kwam erachter dat ik vast zat met mijn creativiteit met dit concept en dat ik niet tevreden was. Ik heb daarom gekozen om het filtersysteem makkelijk te houden en te filteren op squad. Ik ben opnieuw gaan schetsen en de onderstaande schetsen zijn hieruit gekomen. 
 
+<br>
 <br>
 
 ![scgrt-16](https://user-images.githubusercontent.com/112857444/221035297-5a7ab624-7529-46bb-b4f1-364c1f79c18c.jpg)
