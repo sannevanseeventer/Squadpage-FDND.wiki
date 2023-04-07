@@ -27,8 +27,6 @@ Bij het bouwen in deze fase heb ik het voorbeeld gebruikt van de code die werd u
                     </h2>
 ```
 
-<br>
-
 <h4> Comments Node.js </h4>
 
 ```js
