@@ -29,6 +29,30 @@ Bij het bouwen in deze fase heb ik het voorbeeld gebruikt van de code die werd u
 
 <br>
 
+<h4> Comments Node.js </h4>
+
+```js
+
+// Stel in hoe we express gebruiken
+app.set('view engine', 'ejs') // verwijst naar de htmlcode
+app.set('views', './views') // verwijst naar de footer, header en de index
+app.use(express.static('public')) // verwijst naar alle zichtbare onderdelen in de public map
+
+// Maakt een route voor de index, get = informate die je terugkrijgt vanuit de database
+app.get('/', (request, response) => { // Dit zorg ervoor dat je de informatie ontvangt. Je vraagt en krijgteen antwoord terug
+  console.log(request.query.squad) // test met de onderstaande slug squad-a-2022
+
+  let slug = request.query.squad || 'squad-a-2022' // Deze squad is standaard zichtbaar bij een request
+  let orderBy = request.query.orderBy || 'name' // Voor als je wilt sorteren op naam ipv op squad
+  let squadUrl = url + slug + '?orderBy=' + orderBy + '&direction=ASC' // bovenstaande url regel 4 + slug + orderby + volgorde voor naar achter
+
+  fetchJson(squadUrl).then((data) => { // bij gebruik url -> zie je data -> vervolgens response met de index +  data
+    response.render('index', data)
+  })
+
+})
+```
+
 <h4> Code tekstanimatie </h4>
 <br>
 
@@ -67,27 +91,3 @@ Bij bouwfase twee is uiteindelijk mijn gemaakte design uitgekozen en hebben we m
 ```
 
 <br>
-
-<h4> Comments Node.js </h4>
-
-```js
-
-// Stel in hoe we express gebruiken
-app.set('view engine', 'ejs') // verwijst naar de htmlcode
-app.set('views', './views') // verwijst naar de footer, header en de index
-app.use(express.static('public')) // verwijst naar alle zichtbare onderdelen in de public map
-
-// Maakt een route voor de index, get = informate die je terugkrijgt vanuit de database
-app.get('/', (request, response) => { // Dit zorg ervoor dat je de informatie ontvangt. Je vraagt en krijgteen antwoord terug
-  console.log(request.query.squad) // test met de onderstaande slug squad-a-2022
-
-  let slug = request.query.squad || 'squad-a-2022' // Deze squad is standaard zichtbaar bij een request
-  let orderBy = request.query.orderBy || 'name' // Voor als je wilt sorteren op naam ipv op squad
-  let squadUrl = url + slug + '?orderBy=' + orderBy + '&direction=ASC' // bovenstaande url regel 4 + slug + orderby + volgorde voor naar achter
-
-  fetchJson(squadUrl).then((data) => { // bij gebruik url -> zie je data -> vervolgens response met de index +  data
-    response.render('index', data)
-  })
-
-})
-```
