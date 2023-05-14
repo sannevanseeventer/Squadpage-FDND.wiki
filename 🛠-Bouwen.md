@@ -90,7 +90,7 @@ Bij bouwfase twee is uiteindelijk mijn gemaakte design uitgekozen en hebben we m
 
 <br>
 
-## Inzichten tijdens samenwerking
+## Inzichten bouwfase
 
 Tijdens de samenwerking kwam ik erachter dat de naamgeving in mijn geschreven code niet altijd consistent en duidelijk is voor andere teamleden. Ik gebruik verschillende soorten naamgeving door elkaar en dit is verwarrend voor teamleden. Hieronder een voorbeeld.
 
