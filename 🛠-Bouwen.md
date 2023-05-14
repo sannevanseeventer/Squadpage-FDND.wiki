@@ -89,3 +89,18 @@ Bij bouwfase twee is uiteindelijk mijn gemaakte design uitgekozen en hebben we m
 ```
 
 <br>
+
+## Inzichten tijdens samenwerking
+
+Tijdens de samenwerking kwam ik erachter dat de naamgeving in mijn geschreven code niet altijd consistent en duidelijk is voor andere teamleden. Ik gebruik verschillende soorten naamgeving door elkaar en dit is verwarrend voor teamleden. Hieronder een voorbeeld.
+
+```html 
+ <div class="cards-wrapper"> 
+```
+
+```html
+ <div class="logo__container">
+```
+
+Volgende keer ga ik extra goed letten op het schrijven van nette en overzichtelijke code, zodat teamleden meteen begrijpen hoe de code in elkaar zit en wat iets betekent. 
+
