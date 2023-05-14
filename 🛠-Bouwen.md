@@ -102,5 +102,5 @@ Tijdens de samenwerking kwam ik erachter dat de naamgeving in mijn geschreven co
  <div class="logo__container">
 ```
 
-Volgende keer ga ik extra goed letten op het schrijven van nette en overzichtelijke code, zodat teamleden meteen begrijpen hoe de code in elkaar zit en wat iets betekent. 
+Volgende keer ga ik extra goed letten op het schrijven van nette en overzichtelijke code, zodat teamleden meteen begrijpen hoe de code in elkaar zit en wat iets betekent. Er is een issue aangemaakt voor een code refactor. 
 
